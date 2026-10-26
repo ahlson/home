@@ -28,7 +28,7 @@
           "description": "文件管理与下载",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
           "internalUrl": "",
-          "externalUrl": "http://8.162.24.212:2580",
+          "externalUrl": "http://47.99.144.212:3001",
           "type": "server"
         },
         {
