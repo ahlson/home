@@ -23,14 +23,7 @@
       "name": "核心服务",
       "icon": "star",
       "items": [
-        {
-          "name": "Alist",
-          "description": "文件管理与下载",
-          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
-          "internalUrl": "",
-          "externalUrl": "http://47.99.144.212:3001",
-          "type": "server"
-        },
+
         {
           "name": "青龙面板",
           "description": "自动化任务面板",
@@ -48,11 +41,11 @@
           "type": "server"
         },
         {
-          "name": "Inkstone",
-          "description": "私有 Markdown 笔记本",
-          "icon": "https://raw.githubusercontent.com/ahlson/inkstone/c146593f0c2153431433260d0377622906f17e42/public/inkstone-logo.svg",
-          "internalUrl": "",
-          "externalUrl": "https://md.ahlson.uk",
+          "name": "iStoreOS",
+          "description": "路由",
+          "icon": "https://site.istoreos.com/favicon.ico",
+          "internalUrl": "http://192.168.2.6/",
+          "externalUrl": "https://istore.ahlson.uk/",
           "type": "server"
         },
         {
@@ -77,6 +70,22 @@
       "name": "工具",
       "icon": "database",
       "items": [
+        {
+          "name": "Alist",
+          "description": "文件管理与下载",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
+          "internalUrl": "",
+          "externalUrl": "http://47.99.144.212:3001",
+          "type": "server"
+        },
+        {
+          "name": "Inkstone",
+          "description": "私有 Markdown 笔记本",
+          "icon": "https://raw.githubusercontent.com/ahlson/inkstone/c146593f0c2153431433260d0377622906f17e42/public/inkstone-logo.svg",
+          "internalUrl": "",
+          "externalUrl": "https://md.ahlson.uk",
+          "type": "server"
+        },
         {
           "name": "刷题系统",
           "description": "在线刷题练习",
@@ -330,7 +339,7 @@
         {
           "name": "推箱子",
           "description": "经典推箱子小游戏",
-          "icon": "https://index-tts2.org/favicon.ico",
+          "icon": "",
           "internalUrl": "",
           "externalUrl": "https://ecyrbe.github.io/sokoban/",
           "type": "bookmark"
