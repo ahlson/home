@@ -23,15 +23,6 @@
       "name": "核心服务",
       "icon": "star",
       "items": [
-
-        {
-          "name": "青龙面板",
-          "description": "自动化任务面板",
-          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/qinglong.png",
-          "internalUrl": "http://192.168.2.88:5700",
-          "externalUrl": "https://ql.ahlson.uk",
-          "type": "server"
-        },
         {
           "name": "Home Assistant",
           "description": "智能家居系统",
@@ -52,7 +43,7 @@
           "name": "Uptime Kuma",
           "description": "服务监控",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/uptime-kuma.webp",
-          "internalUrl": "",
+          "internalUrl": "http://192.168.2.6:3021",
           "externalUrl": "https://uptime.ahlson.uk",
           "type": "server"
         },
@@ -62,6 +53,22 @@
           "icon": "https://raw.githubusercontent.com/ahlson/CF-Server-Monitor/19af7d1d32f4495e276cc81dd8b1617a9df8fb6a/public/files/logo.svg",
           "internalUrl": "",
           "externalUrl": "https://monitor.ahlson.uk/",
+          "type": "server"
+        },
+        {
+          "name": "WireGuard",
+          "description": "组网",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireguard.png",
+          "internalUrl": "http://10.8.0.1:51821",
+          "externalUrl": "",
+          "type": "server"
+        },
+        {
+          "name": "Komari",
+          "description": "服务器监控",
+          "icon": "https://ss.akz.moe/favicon.ico",
+          "internalUrl": "http://172.26.37.86:25774/",
+          "externalUrl": "",
           "type": "server"
         }
       ]
@@ -74,8 +81,24 @@
           "name": "Alist",
           "description": "文件管理与下载",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
-          "internalUrl": "",
-          "externalUrl": "http://47.99.144.212:3001",
+          "internalUrl": "http://192.168.2.6:5244",
+          "externalUrl": "https://alist.ahlson.uk",
+          "type": "server"
+        },
+        {
+          "name": "青龙面板",
+          "description": "自动化任务面板",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/qinglong.png",
+          "internalUrl": "http://192.168.2.6:5700",
+          "externalUrl": "https://ql.ahlson.uk",
+          "type": "server"
+        },
+        {
+          "name": "思源笔记",
+          "description": "自建笔记服务",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/siyuan.png",
+          "internalUrl": "http://192.168.2.6:6806",
+          "externalUrl": "https://siyuan.ahlson.uk",
           "type": "server"
         },
         {
@@ -88,18 +111,34 @@
         },
         {
           "name": "刷题系统",
-          "description": "在线刷题练习",
+          "description": "在线答题系统",
           "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openbooks.png",
-          "internalUrl": "",
-          "externalUrl": "http://47.99.144.212:3000",
+          "internalUrl": "http://192.168.2.6:3000/",
+          "externalUrl": "https://ques.ahlson.uk/",
           "type": "server"
         },
         {
           "name": "核算助手",
           "description": "核算工资和数据对照",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/apache.png",
-          "internalUrl": "http://192.168.2.88:9981",
+          "internalUrl": "",
           "externalUrl": "https://zxh.ahlson.uk",
+          "type": "server"
+        },
+        {
+          "name": "Alist-备用",
+          "description": "文件管理与下载",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
+          "internalUrl": "",
+          "externalUrl": "http://47.99.144.212:3001",
+          "type": "server"
+        },
+        {
+          "name": "刷题系统-备用",
+          "description": "在线答题系统",
+          "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openbooks.png",
+          "internalUrl": "",
+          "externalUrl": "http://47.99.144.212:3000",
           "type": "server"
         }
       ]
