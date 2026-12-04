@@ -40,19 +40,19 @@
           "type": "server"
         },
         {
-          "name": "Uptime Kuma",
-          "description": "服务监控",
-          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/uptime-kuma.webp",
-          "internalUrl": "http://192.168.2.6:3021",
-          "externalUrl": "https://uptime.ahlson.uk",
+          "name": "飞牛NAS",
+          "description": "自建家庭存储",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/fnos.png",
+          "internalUrl": "http://192.168.2.88:61226/",
+          "externalUrl": "#",
           "type": "server"
         },
         {
-          "name": "monitor",
-          "description": "服务器监控工具",
-          "icon": "https://raw.githubusercontent.com/ahlson/CF-Server-Monitor/19af7d1d32f4495e276cc81dd8b1617a9df8fb6a/public/files/logo.svg",
-          "internalUrl": "",
-          "externalUrl": "https://monitor.ahlson.uk/",
+          "name": "AdGuard Home",
+          "description": "广告和跟踪器拦截",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/adguard-home.png",
+          "internalUrl": "http://192.168.2.6:5380/",
+          "externalUrl": "https://ad.ahlson.uk/",
           "type": "server"
         },
         {
@@ -86,11 +86,35 @@
           "type": "server"
         },
         {
+          "name": "Zephyruso",
+          "description": "VPN流量概览",
+          "icon": "https://icon.ahlson.uk/svg/Zephyruso-dark.svg",
+          "internalUrl": "http://192.168.2.6:9090/ui/zashboard/#/settings?section=overviewSettings",
+          "externalUrl": "#",
+          "type": "server"
+        },
+        {
           "name": "青龙面板",
           "description": "自动化任务面板",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/qinglong.png",
           "internalUrl": "http://192.168.2.6:5700",
           "externalUrl": "https://ql.ahlson.uk",
+          "type": "server"
+        },
+        {
+          "name": "Uptime Kuma",
+          "description": "服务监控",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/uptime-kuma.webp",
+          "internalUrl": "http://192.168.2.6:3021",
+          "externalUrl": "https://uptime.ahlson.uk",
+          "type": "server"
+        },
+        {
+          "name": "monitor",
+          "description": "服务器监控工具",
+          "icon": "https://raw.githubusercontent.com/ahlson/CF-Server-Monitor/19af7d1d32f4495e276cc81dd8b1617a9df8fb6a/public/files/logo.svg",
+          "internalUrl": "",
+          "externalUrl": "https://monitor.ahlson.uk/",
           "type": "server"
         },
         {
