@@ -150,6 +150,14 @@
           "type": "server"
         },
         {
+          "name": "续火花",
+          "description": "某音自动续火花",
+          "icon": "https://dashboardicons.com/api/icons/external/simpleicons/sparkpost/brand.png",
+          "internalUrl": "http://192.168.2.89:8787/",
+          "externalUrl": "",
+          "type": "server"
+        },
+        {
           "name": "Alist-备用",
           "description": "文件管理与下载",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
