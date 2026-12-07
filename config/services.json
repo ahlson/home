@@ -60,7 +60,7 @@
           "description": "组网",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireguard.png",
           "internalUrl": "http://10.8.0.1:51821",
-          "externalUrl": "",
+          "externalUrl": "#",
           "type": "server"
         },
         {
@@ -68,7 +68,7 @@
           "description": "服务器监控",
           "icon": "https://ss.akz.moe/favicon.ico",
           "internalUrl": "http://172.26.37.86:25774/",
-          "externalUrl": "",
+          "externalUrl": "#",
           "type": "server"
         }
       ]
@@ -113,7 +113,7 @@
           "name": "monitor",
           "description": "服务器监控工具",
           "icon": "https://raw.githubusercontent.com/ahlson/CF-Server-Monitor/19af7d1d32f4495e276cc81dd8b1617a9df8fb6a/public/files/logo.svg",
-          "internalUrl": "",
+          "internalUrl": "#",
           "externalUrl": "https://monitor.ahlson.uk/",
           "type": "server"
         },
@@ -129,7 +129,7 @@
           "name": "Inkstone",
           "description": "私有 Markdown 笔记本",
           "icon": "https://raw.githubusercontent.com/ahlson/inkstone/c146593f0c2153431433260d0377622906f17e42/public/inkstone-logo.svg",
-          "internalUrl": "",
+          "internalUrl": "#",
           "externalUrl": "https://md.ahlson.uk",
           "type": "server"
         },
@@ -145,7 +145,7 @@
           "name": "核算助手",
           "description": "核算工资和数据对照",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/apache.png",
-          "internalUrl": "",
+          "internalUrl": "#",
           "externalUrl": "https://zxh.ahlson.uk",
           "type": "server"
         },
@@ -154,14 +154,14 @@
           "description": "某音自动续火花",
           "icon": "https://dashboardicons.com/api/icons/external/simpleicons/sparkpost/brand.png",
           "internalUrl": "http://192.168.2.89:8787/",
-          "externalUrl": "",
+          "externalUrl": "#",
           "type": "server"
         },
         {
           "name": "Alist-备用",
           "description": "文件管理与下载",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
-          "internalUrl": "",
+          "internalUrl": "#",
           "externalUrl": "http://47.99.144.212:3001",
           "type": "server"
         },
@@ -169,7 +169,7 @@
           "name": "刷题系统-备用",
           "description": "在线答题系统",
           "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openbooks.png",
-          "internalUrl": "",
+          "internalUrl": "#",
           "externalUrl": "http://47.99.144.212:3000",
           "type": "server"
         }
