@@ -153,7 +153,7 @@
           "name": "续火花",
           "description": "某音自动续火花",
           "icon": "https://dashboardicons.com/api/icons/external/simpleicons/sparkpost/brand.png",
-          "internalUrl": "http://192.168.2.89:8787/",
+          "internalUrl": "http://192.168.2.89:8787",
           "externalUrl": "#",
           "type": "server"
         },
