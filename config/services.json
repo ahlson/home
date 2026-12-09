@@ -27,7 +27,7 @@
           "name": "Alist",
           "description": "文件管理与下载",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
-          "internalUrl": "http://192.168.2.6:5244",
+          "internalUrl": "http://192.168.2.88:5244",
           "externalUrl": "https://10.12.26.2:5244",
           "type": "server"
         },
