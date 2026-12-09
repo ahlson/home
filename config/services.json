@@ -134,14 +134,6 @@
           "type": "server"
         },
         {
-          "name": "续火花",
-          "description": "某音自动续火花",
-          "icon": "https://dashboardicons.com/api/icons/external/simpleicons/sparkpost/brand.png",
-          "internalUrl": "http://192.168.2.89:8787",
-          "externalUrl": "#",
-          "type": "server"
-        },
-        {
           "name": "Zephyruso",
           "description": "VPN流量概览",
           "icon": "https://icon.ahlson.uk/svg/Zephyruso-dark.svg",
