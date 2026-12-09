@@ -81,7 +81,7 @@
           "name": "青龙面板",
           "description": "自动化任务面板",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/qinglong.png",
-          "internalUrl": "http://192.168.2.6:5700",
+          "internalUrl": "http://192.168.2.88:5700",
           "externalUrl": "https://ql.ahlson.uk",
           "type": "server"
         },
@@ -89,7 +89,7 @@
           "name": "Uptime Kuma",
           "description": "服务监控",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/uptime-kuma.webp",
-          "internalUrl": "http://192.168.2.6:3021",
+          "internalUrl": "http://192.168.2.88:3021",
           "externalUrl": "https://uptime.ahlson.uk",
           "type": "server"
         },
@@ -105,7 +105,7 @@
           "name": "思源笔记",
           "description": "自建笔记服务",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/siyuan.png",
-          "internalUrl": "http://192.168.2.6:6806",
+          "internalUrl": "http://192.168.2.88:6806",
           "externalUrl": "https://siyuan.ahlson.uk",
           "type": "server"
         },
@@ -121,7 +121,7 @@
           "name": "刷题系统",
           "description": "在线答题系统",
           "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openbooks.png",
-          "internalUrl": "http://192.168.2.6:3000/",
+          "internalUrl": "http://192.168.2.88:3000/",
           "externalUrl": "https://ques.ahlson.uk/",
           "type": "server"
         },
