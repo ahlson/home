@@ -24,6 +24,14 @@
       "icon": "star",
       "items": [
         {
+          "name": "Alist",
+          "description": "文件管理与下载",
+          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
+          "internalUrl": "http://192.168.2.6:5244",
+          "externalUrl": "https://10.12.26.2:5244",
+          "type": "server"
+        },
+        {
           "name": "Home Assistant",
           "description": "智能家居系统",
           "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/home-assistant.png",
@@ -69,22 +77,6 @@
       "name": "工具",
       "icon": "database",
       "items": [
-        {
-          "name": "Alist",
-          "description": "文件管理与下载",
-          "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/alist.svg",
-          "internalUrl": "http://192.168.2.6:5244",
-          "externalUrl": "https://10.12.26.2:5244",
-          "type": "server"
-        },
-        {
-          "name": "Zephyruso",
-          "description": "VPN流量概览",
-          "icon": "https://icon.ahlson.uk/svg/Zephyruso-dark.svg",
-          "internalUrl": "http://192.168.2.6:9090/ui/zashboard/#/settings?section=overviewSettings",
-          "externalUrl": "#",
-          "type": "server"
-        },
         {
           "name": "青龙面板",
           "description": "自动化任务面板",
@@ -146,6 +138,14 @@
           "description": "某音自动续火花",
           "icon": "https://dashboardicons.com/api/icons/external/simpleicons/sparkpost/brand.png",
           "internalUrl": "http://192.168.2.89:8787",
+          "externalUrl": "#",
+          "type": "server"
+        },
+        {
+          "name": "Zephyruso",
+          "description": "VPN流量概览",
+          "icon": "https://icon.ahlson.uk/svg/Zephyruso-dark.svg",
+          "internalUrl": "http://192.168.2.6:9090/ui/zashboard/#/settings?section=overviewSettings",
           "externalUrl": "#",
           "type": "server"
         },
